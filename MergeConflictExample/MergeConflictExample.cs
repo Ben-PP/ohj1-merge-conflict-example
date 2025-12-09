@@ -16,7 +16,8 @@ public class MergeConflictExample : PhysicsGame
 {
     public override void Begin()
     {
-        // Kirjoita ohjelmakoodisi tähän
+        PhysicsObject nelio = new PhysicsObject(100, 100, Shape.Rectangle);
+        Add(nelio);
 
         PhoneBackButton.Listen(ConfirmExit, "Lopeta peli");
         Keyboard.Listen(Key.Escape, ButtonState.Pressed, ConfirmExit, "Lopeta peli");
